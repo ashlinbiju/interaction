@@ -1,0 +1,1952 @@
+[
+  {
+    "pocket": {
+      "center": [
+        12.4275,
+        -2.6235,
+        -0.055499999999999994
+      ],
+      "dimensions": [
+        20.357000000000003,
+        15.209,
+        13.835
+      ],
+      "volume": 4283.448995855,
+      "min_coords": [
+        2.2489999999999988,
+        -10.228,
+        -6.973000000000001
+      ],
+      "max_coords": [
+        22.606,
+        4.981,
+        6.862
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 12.4275,
+      "center_y": -2.6235,
+      "center_z": -0.055499999999999994,
+      "size_x": 20.357000000000003,
+      "size_y": 15.209,
+      "size_z": 13.835
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        9.0505,
+        65.77799999999999,
+        38.7275
+      ],
+      "dimensions": [
+        59.851,
+        52.128,
+        51.004999999999995
+      ],
+      "volume": 159131.15889263997,
+      "min_coords": [
+        -20.875,
+        39.71399999999999,
+        13.225000000000001
+      ],
+      "max_coords": [
+        38.976,
+        91.84199999999998,
+        64.22999999999999
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 9.0505,
+      "center_y": 65.77799999999999,
+      "center_z": 38.7275,
+      "size_x": 59.851,
+      "size_y": 52.128,
+      "size_z": 51.004999999999995
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -39.8225,
+        -34.2685,
+        -2.7174999999999994
+      ],
+      "dimensions": [
+        53.473,
+        53.503,
+        51.075
+      ],
+      "volume": 146123.834312925,
+      "min_coords": [
+        -66.559,
+        -61.02,
+        -28.255000000000003
+      ],
+      "max_coords": [
+        -13.085999999999999,
+        -7.517000000000003,
+        22.82
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -39.8225,
+      "center_y": -34.2685,
+      "center_z": -2.7174999999999994,
+      "size_x": 53.473,
+      "size_y": 53.503,
+      "size_z": 51.075
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -17.0915,
+        7.6715,
+        -0.6855000000000002
+      ],
+      "dimensions": [
+        25.889000000000003,
+        15.067,
+        18.455
+      ],
+      "volume": 7198.733785165001,
+      "min_coords": [
+        -30.036,
+        0.1379999999999999,
+        -9.913
+      ],
+      "max_coords": [
+        -4.1469999999999985,
+        15.205,
+        8.541999999999998
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -17.0915,
+      "center_y": 7.6715,
+      "center_z": -0.6855000000000002,
+      "size_x": 25.889000000000003,
+      "size_y": 15.067,
+      "size_z": 18.455
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -18.0605,
+        45.7645,
+        7.749
+      ],
+      "dimensions": [
+        40.517,
+        29.609,
+        31.814
+      ],
+      "volume": 38166.233075342,
+      "min_coords": [
+        -38.319,
+        30.959999999999997,
+        -8.158000000000001
+      ],
+      "max_coords": [
+        2.1980000000000004,
+        60.569,
+        23.656
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -18.0605,
+      "center_y": 45.7645,
+      "center_z": 7.749,
+      "size_x": 40.517,
+      "size_y": 29.609,
+      "size_z": 31.814
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -8.6965,
+        15.7735,
+        27.900000000000002
+      ],
+      "dimensions": [
+        19.809,
+        17.447,
+        25.96
+      ],
+      "volume": 8971.97389308,
+      "min_coords": [
+        -18.601,
+        7.050000000000001,
+        14.920000000000002
+      ],
+      "max_coords": [
+        1.2080000000000002,
+        24.497,
+        40.88
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -8.6965,
+      "center_y": 15.7735,
+      "center_z": 27.900000000000002,
+      "size_x": 19.809,
+      "size_y": 17.447,
+      "size_z": 25.96
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        21.719,
+        -4.9875,
+        11.687999999999999
+      ],
+      "dimensions": [
+        14.04,
+        17.383,
+        14.51
+      ],
+      "volume": 3541.2717132,
+      "min_coords": [
+        14.699000000000002,
+        -13.678999999999998,
+        4.432999999999999
+      ],
+      "max_coords": [
+        28.739,
+        3.7039999999999997,
+        18.942999999999998
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 21.719,
+      "center_y": -4.9875,
+      "center_z": 11.687999999999999,
+      "size_x": 14.04,
+      "size_y": 17.383,
+      "size_z": 14.51
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -49.644499999999994,
+        -27.6335,
+        -4.3855
+      ],
+      "dimensions": [
+        55.721,
+        38.397,
+        47.435
+      ],
+      "volume": 101488.095007095,
+      "min_coords": [
+        -77.505,
+        -46.832,
+        -28.103
+      ],
+      "max_coords": [
+        -21.783999999999995,
+        -8.435000000000002,
+        19.332
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -49.644499999999994,
+      "center_y": -27.6335,
+      "center_z": -4.3855,
+      "size_x": 55.721,
+      "size_y": 38.397,
+      "size_z": 47.435
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        55.560500000000005,
+        15.5325,
+        54.6315
+      ],
+      "dimensions": [
+        15.970999999999997,
+        23.651,
+        15.823
+      ],
+      "volume": 5976.823704582999,
+      "min_coords": [
+        47.575,
+        3.7070000000000007,
+        46.72
+      ],
+      "max_coords": [
+        63.54600000000001,
+        27.358,
+        62.543000000000006
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 55.560500000000005,
+      "center_y": 15.5325,
+      "center_z": 54.6315,
+      "size_x": 15.970999999999997,
+      "size_y": 23.651,
+      "size_z": 15.823
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        12.7445,
+        -20.832,
+        5.4205
+      ],
+      "dimensions": [
+        18.333000000000002,
+        20.067999999999998,
+        21.506999999999998
+      ],
+      "volume": 7912.568192507999,
+      "min_coords": [
+        3.5779999999999994,
+        -30.866,
+        -5.332999999999999
+      ],
+      "max_coords": [
+        21.911,
+        -10.798000000000002,
+        16.174
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 12.7445,
+      "center_y": -20.832,
+      "center_z": 5.4205,
+      "size_x": 18.333000000000002,
+      "size_y": 20.067999999999998,
+      "size_z": 21.506999999999998
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        26.9925,
+        3.5415,
+        7.9085
+      ],
+      "dimensions": [
+        17.549,
+        18.081,
+        19.769
+      ],
+      "volume": 6272.772278660999,
+      "min_coords": [
+        18.218,
+        -5.499,
+        -1.975999999999999
+      ],
+      "max_coords": [
+        35.766999999999996,
+        12.582,
+        17.793
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 26.9925,
+      "center_y": 3.5415,
+      "center_z": 7.9085,
+      "size_x": 17.549,
+      "size_y": 18.081,
+      "size_z": 19.769
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -51.6125,
+        33.6155,
+        1.9200000000000017
+      ],
+      "dimensions": [
+        98.047,
+        134.047,
+        131.494
+      ],
+      "volume": 1728213.3090462459,
+      "min_coords": [
+        -100.636,
+        -33.408,
+        -63.827
+      ],
+      "max_coords": [
+        -2.5889999999999986,
+        100.639,
+        67.667
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -51.6125,
+      "center_y": 33.6155,
+      "center_z": 1.9200000000000017,
+      "size_x": 98.047,
+      "size_y": 134.047,
+      "size_z": 131.494
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        49.7365,
+        34.193,
+        45.769000000000005
+      ],
+      "dimensions": [
+        14.331000000000003,
+        14.116,
+        14.880000000000003
+      ],
+      "volume": 3010.1703724800013,
+      "min_coords": [
+        42.571,
+        27.134999999999998,
+        38.32900000000001
+      ],
+      "max_coords": [
+        56.902,
+        41.251,
+        53.209
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 49.7365,
+      "center_y": 34.193,
+      "center_z": 45.769000000000005,
+      "size_x": 14.331000000000003,
+      "size_y": 14.116,
+      "size_z": 14.880000000000003
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -17.598,
+        20.095,
+        -17.6795
+      ],
+      "dimensions": [
+        13.816,
+        15.022000000000002,
+        22.417
+      ],
+      "volume": 4652.512771984001,
+      "min_coords": [
+        -24.506,
+        12.583999999999998,
+        -28.888
+      ],
+      "max_coords": [
+        -10.689999999999998,
+        27.606,
+        -6.471
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -17.598,
+      "center_y": 20.095,
+      "center_z": -17.6795,
+      "size_x": 13.816,
+      "size_y": 15.022000000000002,
+      "size_z": 22.417
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -23.4455,
+        30.774,
+        83.8785
+      ],
+      "dimensions": [
+        12.951,
+        13.414000000000001,
+        13.200999999999993
+      ],
+      "volume": 2293.3399495139993,
+      "min_coords": [
+        -29.921,
+        24.067,
+        77.278
+      ],
+      "max_coords": [
+        -16.97,
+        37.481,
+        90.479
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -23.4455,
+      "center_y": 30.774,
+      "center_z": 83.8785,
+      "size_x": 12.951,
+      "size_y": 13.414000000000001,
+      "size_z": 13.200999999999993
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -16.558999999999997,
+        8.175,
+        10.0815
+      ],
+      "dimensions": [
+        59.706,
+        57.217999999999996,
+        51.693
+      ],
+      "volume": 176596.620038244,
+      "min_coords": [
+        -46.412,
+        -20.433999999999997,
+        -15.764999999999999
+      ],
+      "max_coords": [
+        13.294000000000004,
+        36.784,
+        35.928
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -16.558999999999997,
+      "center_y": 8.175,
+      "center_z": 10.0815,
+      "size_x": 59.706,
+      "size_y": 57.217999999999996,
+      "size_z": 51.693
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -18.2185,
+        45.792,
+        7.724
+      ],
+      "dimensions": [
+        40.528999999999996,
+        29.778,
+        32.058
+      ],
+      "volume": 38689.92059259599,
+      "min_coords": [
+        -38.483,
+        30.903000000000002,
+        -8.305
+      ],
+      "max_coords": [
+        2.0459999999999994,
+        60.681,
+        23.753
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -18.2185,
+      "center_y": 45.792,
+      "center_z": 7.724,
+      "size_x": 40.528999999999996,
+      "size_y": 29.778,
+      "size_z": 32.058
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        2.6654999999999998,
+        -37.7375,
+        -2.5395
+      ],
+      "dimensions": [
+        24.151,
+        59.707,
+        24.762999999999998
+      ],
+      "volume": 35707.843774591,
+      "min_coords": [
+        -9.41,
+        -67.591,
+        -14.921
+      ],
+      "max_coords": [
+        14.741,
+        -7.883999999999997,
+        9.841999999999999
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 2.6654999999999998,
+      "center_y": -37.7375,
+      "center_z": -2.5395,
+      "size_x": 24.151,
+      "size_y": 59.707,
+      "size_z": 24.762999999999998
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -13.4775,
+        -10.6215,
+        15.5455
+      ],
+      "dimensions": [
+        23.631,
+        23.430999999999997,
+        17.179000000000002
+      ],
+      "volume": 9511.977272019001,
+      "min_coords": [
+        -25.293,
+        -22.336999999999996,
+        6.9559999999999995
+      ],
+      "max_coords": [
+        -1.661999999999999,
+        1.0939999999999994,
+        24.135
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -13.4775,
+      "center_y": -10.6215,
+      "center_z": 15.5455,
+      "size_x": 23.631,
+      "size_y": 23.430999999999997,
+      "size_z": 17.179000000000002
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        15.9645,
+        -17.3555,
+        -33.939
+      ],
+      "dimensions": [
+        38.693,
+        33.715,
+        30.772000000000002
+      ],
+      "volume": 40143.13548014001,
+      "min_coords": [
+        -3.3819999999999997,
+        -34.213,
+        -49.325
+      ],
+      "max_coords": [
+        35.311,
+        -0.49799999999999756,
+        -18.552999999999997
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 15.9645,
+      "center_y": -17.3555,
+      "center_z": -33.939,
+      "size_x": 38.693,
+      "size_y": 33.715,
+      "size_z": 30.772000000000002
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        1.1510000000000002,
+        91.3145,
+        73.064
+      ],
+      "dimensions": [
+        18.386,
+        39.179,
+        21.501999999999995
+      ],
+      "volume": 15488.860211187997,
+      "min_coords": [
+        -8.042,
+        71.725,
+        62.312999999999995
+      ],
+      "max_coords": [
+        10.344,
+        110.904,
+        83.815
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 1.1510000000000002,
+      "center_y": 91.3145,
+      "center_z": 73.064,
+      "size_x": 18.386,
+      "size_y": 39.179,
+      "size_z": 21.501999999999995
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        2.2245,
+        24.668,
+        -1.421
+      ],
+      "dimensions": [
+        31.677,
+        69.796,
+        18.978
+      ],
+      "volume": 41958.98953437601,
+      "min_coords": [
+        -13.614,
+        -10.230000000000004,
+        -10.91
+      ],
+      "max_coords": [
+        18.063,
+        59.566,
+        8.068000000000001
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 2.2245,
+      "center_y": 24.668,
+      "center_z": -1.421,
+      "size_x": 31.677,
+      "size_y": 69.796,
+      "size_z": 18.978
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        16.383000000000003,
+        8.4385,
+        18.088
+      ],
+      "dimensions": [
+        19.736,
+        19.131,
+        20.246
+      ],
+      "volume": 7644.270396335999,
+      "min_coords": [
+        6.515000000000002,
+        -1.1270000000000007,
+        7.965000000000002
+      ],
+      "max_coords": [
+        26.251000000000005,
+        18.003999999999998,
+        28.211
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 16.383000000000003,
+      "center_y": 8.4385,
+      "center_z": 18.088,
+      "size_x": 19.736,
+      "size_y": 19.131,
+      "size_z": 20.246
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -6.441,
+        18.353,
+        -1.125
+      ],
+      "dimensions": [
+        19.822000000000003,
+        19.041999999999998,
+        22.268
+      ],
+      "volume": 8405.068268432002,
+      "min_coords": [
+        -16.352,
+        8.832000000000003,
+        -12.259
+      ],
+      "max_coords": [
+        3.4700000000000015,
+        27.874000000000002,
+        10.009
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -6.441,
+      "center_y": 18.353,
+      "center_z": -1.125,
+      "size_x": 19.822000000000003,
+      "size_y": 19.041999999999998,
+      "size_z": 22.268
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -19.3795,
+        15.518,
+        -25.569000000000003
+      ],
+      "dimensions": [
+        16.579,
+        20.548000000000002,
+        16.19
+      ],
+      "volume": 5515.371077480001,
+      "min_coords": [
+        -27.669,
+        5.244,
+        -33.664
+      ],
+      "max_coords": [
+        -11.09,
+        25.792,
+        -17.474000000000004
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -19.3795,
+      "center_y": 15.518,
+      "center_z": -25.569000000000003,
+      "size_x": 16.579,
+      "size_y": 20.548000000000002,
+      "size_z": 16.19
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        217.3855,
+        24.624499999999998,
+        13.349
+      ],
+      "dimensions": [
+        106.49700000000001,
+        84.089,
+        70.832
+      ],
+      "volume": 634316.584535856,
+      "min_coords": [
+        164.137,
+        -17.42,
+        -22.066999999999997
+      ],
+      "max_coords": [
+        270.634,
+        66.669,
+        48.765
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 217.3855,
+      "center_y": 24.624499999999998,
+      "center_z": 13.349,
+      "size_x": 106.49700000000001,
+      "size_y": 84.089,
+      "size_z": 70.832
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        17.189,
+        2.647,
+        15.6475
+      ],
+      "dimensions": [
+        23.031999999999996,
+        19.842,
+        22.665
+      ],
+      "volume": 10357.926395759998,
+      "min_coords": [
+        5.673000000000002,
+        -7.273999999999999,
+        4.315000000000001
+      ],
+      "max_coords": [
+        28.705,
+        12.568,
+        26.98
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 17.189,
+      "center_y": 2.647,
+      "center_z": 15.6475,
+      "size_x": 23.031999999999996,
+      "size_y": 19.842,
+      "size_z": 22.665
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        20.647,
+        21.843,
+        -17.893
+      ],
+      "dimensions": [
+        16.912000000000003,
+        17.555999999999997,
+        17.345999999999997
+      ],
+      "volume": 5150.150070911999,
+      "min_coords": [
+        12.190999999999997,
+        13.065000000000001,
+        -26.566
+      ],
+      "max_coords": [
+        29.103,
+        30.621,
+        -9.220000000000002
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 20.647,
+      "center_y": 21.843,
+      "center_z": -17.893,
+      "size_x": 16.912000000000003,
+      "size_y": 17.555999999999997,
+      "size_z": 17.345999999999997
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -32.3655,
+        4.2915,
+        -6.452999999999999
+      ],
+      "dimensions": [
+        22.865000000000002,
+        16.205,
+        16.846
+      ],
+      "volume": 6241.903316950001,
+      "min_coords": [
+        -43.798,
+        -3.810999999999999,
+        -14.876
+      ],
+      "max_coords": [
+        -20.932999999999996,
+        12.393999999999998,
+        1.9700000000000006
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -32.3655,
+      "center_y": 4.2915,
+      "center_z": -6.452999999999999,
+      "size_x": 22.865000000000002,
+      "size_y": 16.205,
+      "size_z": 16.846
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        48.715,
+        54.614999999999995,
+        20.8525
+      ],
+      "dimensions": [
+        18.076,
+        18.148000000000003,
+        14.673000000000002
+      ],
+      "volume": 4813.378577904002,
+      "min_coords": [
+        39.67700000000001,
+        45.541,
+        13.515999999999998
+      ],
+      "max_coords": [
+        57.753,
+        63.68899999999999,
+        28.189
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 48.715,
+      "center_y": 54.614999999999995,
+      "center_z": 20.8525,
+      "size_x": 18.076,
+      "size_y": 18.148000000000003,
+      "size_z": 14.673000000000002
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        25.221,
+        4.6325,
+        -2.9450000000000003
+      ],
+      "dimensions": [
+        18.194000000000003,
+        23.131,
+        16.022
+      ],
+      "volume": 6742.7852231080005,
+      "min_coords": [
+        16.124,
+        -6.933,
+        -10.956
+      ],
+      "max_coords": [
+        34.318,
+        16.198,
+        5.065999999999999
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 25.221,
+      "center_y": 4.6325,
+      "center_z": -2.9450000000000003,
+      "size_x": 18.194000000000003,
+      "size_y": 23.131,
+      "size_z": 16.022
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        11.589500000000001,
+        23.633499999999998,
+        5.6795
+      ],
+      "dimensions": [
+        22.707,
+        22.057,
+        18.325000000000003
+      ],
+      "volume": 9178.045079175,
+      "min_coords": [
+        0.23600000000000065,
+        12.604999999999999,
+        -3.4830000000000014
+      ],
+      "max_coords": [
+        22.943,
+        34.662,
+        14.842000000000002
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 11.589500000000001,
+      "center_y": 23.633499999999998,
+      "center_z": 5.6795,
+      "size_x": 22.707,
+      "size_y": 22.057,
+      "size_z": 18.325000000000003
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        32.0115,
+        33.986,
+        12.6915
+      ],
+      "dimensions": [
+        19.357,
+        22.364,
+        18.173
+      ],
+      "volume": 7867.090755003999,
+      "min_coords": [
+        22.333,
+        22.803999999999995,
+        3.6050000000000004
+      ],
+      "max_coords": [
+        41.69,
+        45.168,
+        21.778
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 32.0115,
+      "center_y": 33.986,
+      "center_z": 12.6915,
+      "size_x": 19.357,
+      "size_y": 22.364,
+      "size_z": 18.173
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        3.2815,
+        26.820999999999998,
+        7.6625
+      ],
+      "dimensions": [
+        24.489,
+        21.218,
+        21.535
+      ],
+      "volume": 11189.749709070002,
+      "min_coords": [
+        -8.963000000000001,
+        16.211999999999996,
+        -3.1050000000000004
+      ],
+      "max_coords": [
+        15.526,
+        37.43,
+        18.43
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 3.2815,
+      "center_y": 26.820999999999998,
+      "center_z": 7.6625,
+      "size_x": 24.489,
+      "size_y": 21.218,
+      "size_z": 21.535
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -31.499499999999998,
+        -0.0860000000000003,
+        -13.118500000000001
+      ],
+      "dimensions": [
+        37.393,
+        26.834,
+        29.149
+      ],
+      "volume": 29248.216258538003,
+      "min_coords": [
+        -50.196,
+        -13.503,
+        -27.693
+      ],
+      "max_coords": [
+        -12.802999999999997,
+        13.331,
+        1.4559999999999995
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -31.499499999999998,
+      "center_y": -0.0860000000000003,
+      "center_z": -13.118500000000001,
+      "size_x": 37.393,
+      "size_y": 26.834,
+      "size_z": 29.149
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        10.7015,
+        12.7325,
+        22.191499999999998
+      ],
+      "dimensions": [
+        27.201,
+        19.971,
+        19.721
+      ],
+      "volume": 10713.061923291001,
+      "min_coords": [
+        -2.899000000000001,
+        2.747,
+        12.330999999999998
+      ],
+      "max_coords": [
+        24.302,
+        22.718,
+        32.052
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 10.7015,
+      "center_y": 12.7325,
+      "center_z": 22.191499999999998,
+      "size_x": 27.201,
+      "size_y": 19.971,
+      "size_z": 19.721
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -0.34450000000000003,
+        2.9314999999999998,
+        -19.8835
+      ],
+      "dimensions": [
+        25.639,
+        32.337,
+        80.59100000000001
+      ],
+      "volume": 66817.058650713,
+      "min_coords": [
+        -13.164,
+        -13.237000000000002,
+        -60.179
+      ],
+      "max_coords": [
+        12.475,
+        19.1,
+        20.412000000000003
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -0.34450000000000003,
+      "center_y": 2.9314999999999998,
+      "center_z": -19.8835,
+      "size_x": 25.639,
+      "size_y": 32.337,
+      "size_z": 80.59100000000001
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        15.368,
+        17.0735,
+        23.0535
+      ],
+      "dimensions": [
+        18.014,
+        15.512999999999998,
+        35.882999999999996
+      ],
+      "volume": 10027.546763705997,
+      "min_coords": [
+        6.361000000000001,
+        9.317,
+        5.112000000000002
+      ],
+      "max_coords": [
+        24.375,
+        24.83,
+        40.995
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 15.368,
+      "center_y": 17.0735,
+      "center_z": 23.0535,
+      "size_x": 18.014,
+      "size_y": 15.512999999999998,
+      "size_z": 35.882999999999996
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        25.41,
+        0.4125000000000001,
+        12.083
+      ],
+      "dimensions": [
+        31.216,
+        26.327,
+        40.135999999999996
+      ],
+      "volume": 32984.713293952,
+      "min_coords": [
+        9.802,
+        -12.751000000000001,
+        -7.984999999999998
+      ],
+      "max_coords": [
+        41.018,
+        13.576,
+        32.150999999999996
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 25.41,
+      "center_y": 0.4125000000000001,
+      "center_z": 12.083,
+      "size_x": 31.216,
+      "size_y": 26.327,
+      "size_z": 40.135999999999996
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        63.741,
+        2.953,
+        -2.205
+      ],
+      "dimensions": [
+        18.858000000000004,
+        20.41,
+        20.596
+      ],
+      "volume": 7927.231100880002,
+      "min_coords": [
+        54.312,
+        -7.252000000000001,
+        -12.503
+      ],
+      "max_coords": [
+        73.17,
+        13.158,
+        8.093
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 63.741,
+      "center_y": 2.953,
+      "center_z": -2.205,
+      "size_x": 18.858000000000004,
+      "size_y": 20.41,
+      "size_z": 20.596
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        16.8675,
+        22.9705,
+        16.7215
+      ],
+      "dimensions": [
+        22.973,
+        22.403000000000002,
+        17.705000000000002
+      ],
+      "volume": 9112.128226895002,
+      "min_coords": [
+        5.381,
+        11.769,
+        7.868999999999998
+      ],
+      "max_coords": [
+        28.354,
+        34.172000000000004,
+        25.573999999999998
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 16.8675,
+      "center_y": 22.9705,
+      "center_z": 16.7215,
+      "size_x": 22.973,
+      "size_y": 22.403000000000002,
+      "size_z": 17.705000000000002
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -5.7010000000000005,
+        -1.4415,
+        17.491500000000002
+      ],
+      "dimensions": [
+        20.192,
+        18.831,
+        21.635
+      ],
+      "volume": 8226.39616752,
+      "min_coords": [
+        -15.797,
+        -10.857,
+        6.674000000000001
+      ],
+      "max_coords": [
+        4.395,
+        7.974,
+        28.309000000000005
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -5.7010000000000005,
+      "center_y": -1.4415,
+      "center_z": 17.491500000000002,
+      "size_x": 20.192,
+      "size_y": 18.831,
+      "size_z": 21.635
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -0.5039999999999996,
+        1.455499999999999,
+        13.513
+      ],
+      "dimensions": [
+        31.622,
+        46.638999999999996,
+        39.018
+      ],
+      "volume": 57544.466594244,
+      "min_coords": [
+        -16.314999999999998,
+        -21.863999999999997,
+        -5.996
+      ],
+      "max_coords": [
+        15.307,
+        24.775,
+        33.022
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -0.5039999999999996,
+      "center_y": 1.455499999999999,
+      "center_z": 13.513,
+      "size_x": 31.622,
+      "size_y": 46.638999999999996,
+      "size_z": 39.018
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        4.7925,
+        -9.6175,
+        13.9235
+      ],
+      "dimensions": [
+        22.035,
+        17.291,
+        16.859
+      ],
+      "volume": 6423.400131915,
+      "min_coords": [
+        -6.225,
+        -18.262999999999998,
+        5.494
+      ],
+      "max_coords": [
+        15.81,
+        -0.9719999999999995,
+        22.353
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 4.7925,
+      "center_y": -9.6175,
+      "center_z": 13.9235,
+      "size_x": 22.035,
+      "size_y": 17.291,
+      "size_z": 16.859
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        129.265,
+        131.0285,
+        164.6035
+      ],
+      "dimensions": [
+        34.396,
+        63.289,
+        60.769000000000005
+      ],
+      "volume": 132287.33385343602,
+      "min_coords": [
+        112.06699999999998,
+        99.38400000000001,
+        134.219
+      ],
+      "max_coords": [
+        146.463,
+        162.673,
+        194.988
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 129.265,
+      "center_y": 131.0285,
+      "center_z": 164.6035,
+      "size_x": 34.396,
+      "size_y": 63.289,
+      "size_z": 60.769000000000005
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        -0.05600000000000094,
+        -3.8104999999999976,
+        -2.2910000000000004
+      ],
+      "dimensions": [
+        87.00399999999999,
+        124.277,
+        89.25200000000001
+      ],
+      "volume": 965045.827831216,
+      "min_coords": [
+        -43.55799999999999,
+        -65.949,
+        -46.917
+      ],
+      "max_coords": [
+        43.446,
+        58.328,
+        42.33500000000001
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": -0.05600000000000094,
+      "center_y": -3.8104999999999976,
+      "center_z": -2.2910000000000004,
+      "size_x": 87.00399999999999,
+      "size_y": 124.277,
+      "size_z": 89.25200000000001
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        7.5675,
+        -8.350999999999999,
+        -2.5205
+      ],
+      "dimensions": [
+        46.951,
+        54.926,
+        57.691
+      ],
+      "volume": 148775.317644566,
+      "min_coords": [
+        -15.908000000000001,
+        -35.814,
+        -31.366
+      ],
+      "max_coords": [
+        31.043,
+        19.112000000000002,
+        26.325000000000003
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 7.5675,
+      "center_y": -8.350999999999999,
+      "center_z": -2.5205,
+      "size_x": 46.951,
+      "size_y": 54.926,
+      "size_z": 57.691
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        16.399,
+        23.186,
+        17.4615
+      ],
+      "dimensions": [
+        19.964,
+        21.426000000000002,
+        18.481
+      ],
+      "volume": 7905.223059384001,
+      "min_coords": [
+        6.417000000000002,
+        12.472999999999999,
+        8.221
+      ],
+      "max_coords": [
+        26.381,
+        33.899,
+        26.702
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 16.399,
+      "center_y": 23.186,
+      "center_z": 17.4615,
+      "size_x": 19.964,
+      "size_y": 21.426000000000002,
+      "size_z": 18.481
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        12.619500000000002,
+        28.5355,
+        2.6025
+      ],
+      "dimensions": [
+        18.851,
+        14.049,
+        14.143
+      ],
+      "volume": 3745.599576957,
+      "min_coords": [
+        3.1940000000000026,
+        21.511,
+        -4.469
+      ],
+      "max_coords": [
+        22.045,
+        35.56,
+        9.674
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 12.619500000000002,
+      "center_y": 28.5355,
+      "center_z": 2.6025,
+      "size_x": 18.851,
+      "size_y": 14.049,
+      "size_z": 14.143
+    }
+  },
+  {
+    "pocket": {
+      "center": [
+        11.648499999999999,
+        36.8435,
+        34.322
+      ],
+      "dimensions": [
+        13.719,
+        13.838999999999999,
+        14.368000000000002
+      ],
+      "volume": 2727.868838688,
+      "min_coords": [
+        4.788999999999999,
+        29.924,
+        27.138
+      ],
+      "max_coords": [
+        18.508,
+        43.763,
+        41.506
+      ],
+      "residues": [],
+      "druggability_score": 0.5,
+      "hydrophobicity": 0.5,
+      "n_alpha_spheres": 0,
+      "score": 50,
+      "surface_area": 0
+    },
+    "optimal_grid_box": {
+      "center_x": 11.648499999999999,
+      "center_y": 36.8435,
+      "center_z": 34.322,
+      "size_x": 13.719,
+      "size_y": 13.838999999999999,
+      "size_z": 14.368000000000002
+    }
+  }
+]

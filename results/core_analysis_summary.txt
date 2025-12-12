@@ -1,0 +1,12 @@
+Drug-Protein Interaction Core Analysis
+========================================
+
+Protein: example_protein.pdb
+Ligand: aspirin_clean.sdf
+Pockets detected: 1
+Best pocket: 1
+Best affinity: -443.50 kcal/mol
+
+Pocket Details:
+---------------
+Pocket 1: Volume=87623.0, Center=(16.4,25.4,1.9)

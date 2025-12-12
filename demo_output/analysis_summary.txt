@@ -1,0 +1,14 @@
+================================================================================
+DRUG-PROTEIN INTERACTION ANALYSIS - COMPREHENSIVE REPORT
+================================================================================
+
+Analysis Date: 2025-10-17 07:53:18
+Protein: example_protein.pdb
+Ligand:  aspirin_clean.sdf
+
+POCKET DETECTION RESULTS:
+--------------------------------------------------------------------------------
+Total pockets detected: 1
+Detection method: Geometry-based (3D grid + DBSCAN)
+
+Pocket 1:

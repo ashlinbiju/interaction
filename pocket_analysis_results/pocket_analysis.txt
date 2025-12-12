@@ -1,0 +1,13 @@
+Pocket Analysis - 2025-10-17 07:27:21
+==================================================
+
+Protein: example_protein.pdb
+Total pockets detected: 1
+
+
+Pocket 1:
+  • Volume:     87,623.0 Å³
+  • Center:     (16.36, 25.38, 1.91) Å
+  • Dimensions: 47.0 × 70.0 × 64.0 Å
+  • Residues:   14 amino acids
+  • Key residues: B:ILE85, B:GLY27, A:ALA28, A:GLY27, A:THR26... (and 9 more)
